@@ -2,7 +2,7 @@
 
 Portal da comunidade brasileira de Zenless Zone Zero. O visual é inspirado em New Eridu, nas Hollows e na paleta de cores da Yuzuha.
 
-**[Acessar site](https://cuca-lereio.github.io/site-zzzbr/)**
+**[Acessar site](https://cuca-lereio.github.io/Site-ZZZBR/)**
 
 ## Recursos
 
