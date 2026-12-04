@@ -1,17 +1,19 @@
 # Site ZZZBR
 
-Portal estático em português para a comunidade brasileira de fãs de Zenless Zone Zero. Projeto de front-end com identidade visual inspirada em New Eridu, Yuzuha e Hollows.
+Portal da comunidade brasileira de Zenless Zone Zero. O visual é inspirado em New Eridu, nas Hollows e na paleta de cores da Yuzuha.
+
+**[Acessar site](https://cuca-lereio.github.io/site-zzzbr/)**
 
 ## Recursos
 
-- Layout responsivo com CSS Grid, Flexbox e media queries.
-- Ilustrações SVG, animações CSS e controle de movimento.
-- Menu mobile, IntersectionObserver e indicador de rolagem.
-- Seções de apresentação, agenda, notícias, equipe, galeria e Discord.
+- Layout responsivo com CSS Grid e Flexbox.
+- Ilustrações em SVG, animações e opção de pausa.
+- Menu para dispositivos móveis e indicador de rolagem.
+- Seções de apresentação, agenda, notícias, equipe e galeria.
 
 ## Tecnologias
 
-HTML5, CSS e JavaScript, sem frameworks ou dependências de instalação.
+HTML, CSS e JavaScript puro. O site é estático e está hospedado no GitHub Pages.
 
 ## Estrutura
 
@@ -20,21 +22,14 @@ index.html
 assets/
   css/styles.css
   js/main.js
-README.md
-.gitignore
-.nojekyll
 ```
 
 ## Execução local
 
-Abra `index.html` em um navegador moderno ou execute `python -m http.server 8000` na pasta do projeto.
+Abra o arquivo `index.html` no navegador ou execute `python -m http.server 8000` na raiz do projeto.
 
-## Hospedagem
+## Em desenvolvimento
 
-Para ativar o GitHub Pages, acesse Settings → Pages → Deploy from a branch, escolha main e / (root) e salve. Os caminhos dos recursos são relativos.
+A integração com o Discord, a contagem de membros e a atualização da agenda fazem parte das próximas melhorias.
 
-## Estado do projeto
-
-Protótipo visual. Convite, widget, contagem de membros e datas de eventos ainda não estão integrados. Não há backend, banco de dados ou autenticação. Nunca publique tokens ou informações internas.
-
-Projeto independente de fãs, sem afiliação oficial à HoYoverse. Zenless Zone Zero e seus elementos pertencem aos respectivos titulares.
+O ZZZBR é uma comunidade independente de fãs, sem afiliação oficial à HoYoverse.
